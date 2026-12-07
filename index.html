@@ -13,13 +13,44 @@
     .hero{padding:78px 0 65px;text-align:center}.eyebrow{color:var(--accent2);letter-spacing:3px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(3.5rem,12vw,7rem);line-height:1;margin:15px 0;background:linear-gradient(90deg,#fff,#a99aff);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:8px}.hero p{max-width:590px;margin:18px auto;color:var(--muted);font-size:1.08rem}.pill{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:7px 14px;color:#d9d5ff;font-size:.85rem}
     section{padding:34px 0}.heading{font-size:1.65rem;margin:0 0 18px}.heading span{color:var(--accent)}.card{background:linear-gradient(145deg,rgba(24,29,44,.96),rgba(15,18,29,.96));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 16px 45px #0003}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.info{padding:14px 0;border-bottom:1px solid var(--line)}.info:last-child{border:0}.label{display:block;color:var(--muted);font-size:.82rem}.value{font-weight:700}.muted{color:var(--muted)}.quote{font-size:1.05rem;color:#e4e1f8}.signature{color:var(--accent2);margin-top:15px}.socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.social{display:inline-flex;align-items:center;gap:10px;text-decoration:none;padding:11px 17px;border-radius:12px;font-weight:700}.social:hover{filter:brightness(1.12)}.facebook{background:#1877f2}.tiktok{background:#252535;border:1px solid #44445a}.instagram{background:linear-gradient(110deg,#833ab4,#fd1d1d,#fcb045)}.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:6px 12px;margin:5px;color:#d9d5ff}.placeholder{border:1px dashed #454b60;border-radius:14px;padding:28px;text-align:center;color:var(--muted)}.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.photo-slot{aspect-ratio:1/1;border:1px dashed #55516f;border-radius:14px;background:linear-gradient(145deg,#1b2030,#111521);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#c9c3ff}.photo-slot span{font-size:1.8rem}.photo-slot small{color:var(--muted)}.birthday-card{text-align:center;background:linear-gradient(145deg,#211b3c,#121622)}.birthday-emoji{font-size:2rem;letter-spacing:5px}.birthday-card h3{font-size:1.8rem;margin:8px 0}.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px auto;max-width:650px}.countdown div{padding:14px 6px;border:1px solid #9b8cff55;border-radius:14px;background:#090b124d}.countdown strong{display:block;font-size:clamp(1.5rem,6vw,2.5rem);color:#c5baff;font-variant-numeric:tabular-nums}.countdown span{display:block;color:var(--muted);font-size:.78rem}.birthday-note{color:var(--accent2);font-weight:700;margin-bottom:0}footer{text-align:center;color:var(--muted);padding:38px 0 28px;border-top:1px solid var(--line);margin-top:35px;font-size:.9rem}
     @media(max-width:650px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{align-items:flex-start;flex-direction:column}.nav a{margin:0 12px 0 0}.hero{padding:58px 0 45px}.grid{grid-template-columns:1fr}.card{padding:19px}.hero h1{letter-spacing:4px}}
+
+    /* RATUL MINI GAMES */
+    .games-intro{color:var(--muted);max-width:720px}
+    .games-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .game-tile{background:linear-gradient(145deg,rgba(24,29,44,.96),rgba(15,18,29,.96));border:1px solid var(--line);border-radius:18px;padding:18px;cursor:pointer;color:var(--text);text-align:left;transition:transform .18s,border-color .18s;width:100%}
+    .game-tile:hover{transform:translateY(-2px);border-color:var(--accent)}
+    .game-tile strong{display:block;font-size:1.08rem}.game-tile small{color:var(--muted)}
+    .game-panel{background:linear-gradient(145deg,rgba(24,29,44,.98),rgba(15,18,29,.98));border:1px solid var(--line);border-radius:20px;padding:22px}
+    .game-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .game-btn{border:1px solid var(--line);border-radius:12px;padding:11px 15px;background:var(--panel);color:var(--text);font-weight:700;cursor:pointer}
+    .game-btn.primary{background:linear-gradient(120deg,var(--accent),var(--glow));border-color:var(--accent)}
+    .game-btn:disabled{opacity:.55;cursor:not-allowed}
+    .mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+    .mode-card{border:1px solid var(--line);border-radius:15px;padding:16px;background:var(--panel);color:var(--text);cursor:pointer;text-align:left}
+    .mode-card strong{display:block;font-size:1.1rem}.mode-card small{color:var(--muted)}
+    .mode-card.easy{border-color:#38b87988}.mode-card.hard{border-color:#f06b7788}
+    .game-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:15px 0}
+    .game-stat{padding:11px 8px;border:1px solid var(--line);border-radius:12px;text-align:center;background:#0002}
+    .game-stat small{display:block;color:var(--muted);font-size:.75rem}.game-stat strong{font-size:1.12rem}
+    .game-question{font-size:1.15rem;font-weight:800;margin:16px 0;text-align:center}
+    .game-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .game-option{min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);padding:12px;cursor:pointer;font-weight:700}
+    .game-option:hover{border-color:var(--accent)}
+    .game-option:disabled{cursor:default;opacity:.88}
+    .game-option.color-option{display:flex;align-items:center;gap:10px;justify-content:flex-start}
+    .color-dot{width:25px;height:25px;border-radius:8px;border:1px solid #ffffff66;flex:none}
+    .game-feedback{min-height:28px;text-align:center;font-weight:700;margin:13px 0}
+    .game-hidden{display:none!important}
+    .game-notice{color:var(--muted);font-size:.85rem}
+    @media(max-width:650px){.games-grid{grid-template-columns:1fr}.game-panel{padding:16px}.game-stats{grid-template-columns:repeat(3,1fr)}.game-options{grid-template-columns:1fr 1fr}}
+
   </style>
 </head>
 <body>
   <div class="wrap">
     <nav class="nav">
       <div class="brand">RATUL</div>
-      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="theme-button" id="themeButton" type="button" aria-label="Change website color"><span class="palette-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.1a2 2 0 0 0 1.45-3.35 1.45 1.45 0 0 1 1.05-2.45H17a3.8 3.8 0 0 0 3.8-3.8A8 8 0 0 0 12 3.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="7.8" cy="10" r="1.35" fill="#ff8fbd"/><circle cx="11" cy="7.1" r="1.35" fill="#f4c65e"/><circle cx="15.1" cy="8.1" r="1.35" fill="#72dfa0"/><circle cx="8.2" cy="14.2" r="1.35" fill="#55c7ff"/></svg></span><span id="themeName">Change Color</span></button><span><a href="#about">About</a><a href="#birthday">Birthday</a><a href="#dreams">Dreams</a><a href="#people">People</a><a href="#diary">Diary</a><a href="#contact">Contact</a></span></div>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="theme-button" id="themeButton" type="button" aria-label="Change website color"><span class="palette-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.1a2 2 0 0 0 1.45-3.35 1.45 1.45 0 0 1 1.05-2.45H17a3.8 3.8 0 0 0 3.8-3.8A8 8 0 0 0 12 3.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="7.8" cy="10" r="1.35" fill="#ff8fbd"/><circle cx="11" cy="7.1" r="1.35" fill="#f4c65e"/><circle cx="15.1" cy="8.1" r="1.35" fill="#72dfa0"/><circle cx="8.2" cy="14.2" r="1.35" fill="#55c7ff"/></svg></span><span id="themeName">Change Color</span></button><span><a href="#about">About</a><a href="#birthday">Birthday</a><a href="#dreams">Dreams</a><a href="#people">People</a><a href="#diary">Diary</a><a href="#contact">Contact</a><a href="#miniGames">Games</a></span></div>
     </nav>
     <header class="hero">
       <div class="eyebrow">My Personal Life Website</div>
@@ -136,6 +167,52 @@
         <div class="placeholder">Tomar video ekhane pore add korte parbe.</div>
       </div>
     </section>
+
+    <section id="miniGames">
+      <h2 class="heading"><span>🎮</span> RATUL MINI GAMES</h2>
+      <p class="games-intro">৬টি মজার গেম। প্রতিটি গেমে Easy ও Hard mode, ১০০টি করে আলাদা প্রশ্ন/লেভেল, ৫টি Life, Points এবং High Score!</p>
+      <div class="game-panel">
+        <div id="gameHome">
+          <div class="game-row"><h3 style="margin:0">Choose your game</h3><span class="pill">৬০০ × ২ challenges</span></div>
+          <div class="games-grid" id="gameTiles"></div>
+        </div>
+        <div id="gameMode" class="game-hidden">
+          <div class="game-row"><button class="game-btn" id="backToGames">← All Games</button><strong id="chosenGameName"></strong></div>
+          <div class="mode-grid">
+            <button class="mode-card easy" data-mode="easy"><strong>😊 EASY MODE</strong><small>সহজ থেকে মাঝারি চ্যালেঞ্জ · প্রতি সঠিক উত্তরে ১০ পয়েন্ট</small></button>
+            <button class="mode-card hard" data-mode="hard"><strong>😈 HARD MODE</strong><small>আরও কঠিন চ্যালেঞ্জ · প্রতি সঠিক উত্তরে ২০ পয়েন্ট</small></button>
+          </div>
+          <p class="game-notice">প্রতিটি mode-এ ১০০টি প্রশ্ন/লেভেল। নতুন গেমে আগের প্রশ্ন আর আসবে না।</p>
+        </div>
+        <div id="gamePlay" class="game-hidden">
+          <div class="game-row">
+            <button class="game-btn" id="quitGame">← গেম তালিকা</button>
+            <strong id="playTitle">Game</strong>
+            <span class="pill" id="playMode">EASY</span>
+          </div>
+          <div class="game-stats">
+            <div class="game-stat"><small>POINTS</small><strong id="currentPoints">0 ⭐</strong></div>
+            <div class="game-stat"><small>LIVES</small><strong id="currentLives">❤️❤️❤️❤️❤️</strong></div>
+            <div class="game-stat"><small>QUESTION</small><strong id="currentQuestion">1 / 100</strong></div>
+          </div>
+          <div class="game-row game-notice"><span id="bestScore">High Score: 0</span><span id="lifetimePoints">Lifetime: 0</span></div>
+          <div id="questionArea">
+            <div class="game-question" id="questionText"></div>
+            <div id="colorPreview" class="game-hidden" style="width:86px;height:86px;border-radius:18px;border:2px solid #ffffff66;margin:12px auto 18px"></div>
+            <div class="game-options" id="answerOptions"></div>
+            <div class="game-feedback" id="gameFeedback" aria-live="polite"></div>
+          </div>
+          <div id="gameOverArea" class="game-hidden" style="text-align:center;padding:18px 0">
+            <div style="font-size:2.4rem">🏁</div><h3 id="gameOverTitle">Game Over!</h3>
+            <p id="gameOverText" class="muted"></p>
+            <button class="game-btn primary" id="newGameButton">New Game 🔄</button>
+            <button class="game-btn" id="changeModeButton">Change Mode</button>
+          </div>
+        </div>
+      </div>
+      <p class="game-notice" style="margin-top:12px">স্কোর ও ব্যবহৃত প্রশ্ন এই browser-এ save হবে। অন্য device/browser-এ একই score দেখা নাও যেতে পারে।</p>
+    </section>
+
     <footer>Made by AH Ratul<br><span>Software Developer</span><br><span>©</span><br><span>Amar golpo ekhanei sesh noy...</span></footer>
   </div>
   <script>
@@ -198,6 +275,192 @@
     }
     updateBirthdayCountdown();
     setInterval(updateBirthdayCountdown, 1000);
+
+    // RATUL MINI GAMES: local browser saves points, high scores and used questions.
+    const miniGames = [
+      {id:"brain",name:"🧠 Brain Test",desc:"ধাঁধা ও বুদ্ধির খেলা"},
+      {id:"color",name:"🎨 Color Match",desc:"রং চিনে সঠিক উত্তর দাও"},
+      {id:"math",name:"➕ Math Challenge",desc:"গণিতের চ্যালেঞ্জ"},
+      {id:"odd",name:"👀 Odd One Out",desc:"বেমানান জিনিসটি খুঁজে বের করো"},
+      {id:"emoji",name:"🤔 Emoji Puzzle",desc:"ইমোজির মানে মেলাও"},
+      {id:"riddle",name:"💡 Quick Riddle",desc:"ছোট ছোট ধাঁধা"}
+    ];
+    const gameStoreKey = "ratulMiniGamesV1";
+    let gameStore = {used:{},high:{},lifetime:0};
+    try {
+      const saved = JSON.parse(localStorage.getItem(gameStoreKey) || "null");
+      if (saved && typeof saved === "object") gameStore = {...gameStore,...saved,used:saved.used||{},high:saved.high||{}};
+    } catch(e) {}
+    function saveGameStore(){try{localStorage.setItem(gameStoreKey,JSON.stringify(gameStore));}catch(e){}}
+    let selectedGame = null, selectedMode = "easy", currentQuestion = null;
+    let gamePoints = 0, gameLives = 5, answered = false, questionNumber = 0;
+
+    const $ = id => document.getElementById(id);
+    function renderGameTiles(){
+      $("gameTiles").innerHTML = miniGames.map(g=>`<button class="game-tile" data-game="${g.id}"><strong>${g.name}</strong><small>${g.desc} · Easy + Hard</small></button>`).join("");
+      document.querySelectorAll("[data-game]").forEach(b=>b.addEventListener("click",()=>openGameMode(b.dataset.game)));
+    }
+    function openGameMode(id){
+      selectedGame=miniGames.find(g=>g.id===id);
+      $("gameHome").classList.add("game-hidden");$("gamePlay").classList.add("game-hidden");$("gameMode").classList.remove("game-hidden");
+      $("chosenGameName").textContent=selectedGame.name;
+    }
+    function question(id,prompt,options,answer,swatch=null){
+      return {id,prompt,options:options.map(x=>typeof x==="string"?{label:x}:x),answer,swatch};
+    }
+    const palettes=[
+      ["Red","#ef4444"],["Blue","#3b82f6"],["Green","#22c55e"],["Yellow","#eab308"],["Purple","#a855f7"],
+      ["Orange","#f97316"],["Pink","#ec4899"],["Cyan","#06b6d4"],["White","#f8fafc"],["Black","#111827"],
+      ["Lime","#84cc16"],["Teal","#14b8a6"],["Indigo","#6366f1"],["Coral","#fb7185"],["Brown","#92400e"],
+      ["Violet","#8b5cf6"],["Gold","#d4a017"],["Navy","#1e3a8a"],["Mint","#6ee7b7"],["Gray","#9ca3af"]
+    ];
+    const oddSetsEasy=[
+      [["🍎","🍐","🍊","🚲"],3], [["🐶","🐱","🐰","🚕"],3], [["🚌","🚗","🚲","🍌"],3], [["🌹","🌷","🌻","⚽"],3],
+      [["Monday","Tuesday","Friday","April"],3], [["1","3","5","8"],3], [["চামচ","কাঁটা","প্লেট","জুতা"],3], [["ঢাকা","চট্টগ্রাম","খুলনা","আম"],3],
+      [["গোলাপ","জুঁই","শাপলা","বাঘ"],3], [["সূর্য","চাঁদ","তারা","বই"],3]
+    ];
+    const oddSetsHard=[
+      [["বর্গ","ত্রিভুজ","আয়তক্ষেত্র","ঘনক"],3], [["কবিতা","গল্প","উপন্যাস","থার্মোমিটার"],3], [["Mercury","Venus","Mars","Pacific"],3],
+      [["2","3","5","9"],3], [["January","March","May","June"],3], [["কীবোর্ড","মাউস","মনিটর","কম্পাস"],3],
+      [["শ্বাস","হৃদস্পন্দন","রক্তসঞ্চালন","বৃষ্টিপাত"],3], [["সমান্তরাল","লম্ব","তির্যক","বেগ"],3],
+      [["চাল","গম","ভুট্টা","আলু"],3], [["বুধ","শুক্র","পৃথিবী","ধ্রুবতারা"],3]
+    ];
+    const emojiPairs=[
+      ["🐝 + 🍯","মৌমাছি ও মধু"],["🌧️ + 🌈","বৃষ্টি ও রংধনু"],["🌙 + ⭐","চাঁদ ও তারা"],["🐟 + 🌊","মাছ ও সমুদ্র"],
+      ["🍎 + 🌳","আপেল ও গাছ"],["🐱 + 🧶","বিড়াল ও উলের বল"],["🚗 + 🛣️","গাড়ি ও রাস্তা"],["📚 + ✏️","বই ও পেন্সিল"],
+      ["☀️ + 🌻","সূর্য ও সূর্যমুখী"],["❄️ + ☃️","তুষার ও স্নোম্যান"],["🐶 + 🦴","কুকুর ও হাড়"],["🍵 + 🍪","চা ও বিস্কুট"],
+      ["🎂 + 🕯️","জন্মদিনের কেক"],["🧑‍🚀 + 🚀","মহাকাশযাত্রা"],["🌱 + 💧","গাছের চারা ও পানি"],["🏖️ + ☀️","রোদেলা সমুদ্রসৈকত"],
+      ["🦋 + 🌸","প্রজাপতি ও ফুল"],["🔒 + 🔑","তালা ও চাবি"],["⏰ + 🛏️","ঘুম থেকে ওঠা"],["🎨 + 🖌️","রং ও তুলি"]
+    ];
+    function buildQuestionBank(gameId,mode){
+      const list=[];
+      for(let i=0;i<100;i++){
+        const hard=mode==="hard", n=i+1;
+        if(gameId==="brain"){
+          if(!hard){
+            const start=i+2,step=(i%8)+2,ans=start+step*3;
+            list.push(question("brain-"+mode+"-"+i,`ধারাটি সম্পূর্ণ করো: ${start}, ${start+step}, ${start+2*step}, ?`,[String(ans+step),String(ans),String(ans+2)],1));
+          }else{
+            const start=i+2,ans=(start+3)**2;
+            list.push(question("brain-"+mode+"-"+i,`ধারাটি সম্পূর্ণ করো: ${start**2}, ${(start+1)**2}, ${(start+2)**2}, ?`,[String(ans+1),String(ans),String(ans-1)],1));
+          }
+        } else if(gameId==="math"){
+          let a,b,ans,prompt,opts;
+          if(!hard){
+            a=i+5;b=(i*11)%30+2;
+            if(i%3===0){ans=a+b;prompt=`${a} + ${b} = কত?`;}
+            else if(i%3===1){if(b>a)[a,b]=[b,a];ans=a-b;prompt=`${a} − ${b} = কত?`;}
+            else{a=(i%12)+2;b=(i%8)+2;ans=a*b;prompt=`${a} × ${b} = কত?`;}
+          }else{
+            a=(i%17)+8;b=(i%13)+3;const c=(i%9)+2;
+            if(i%3===0){ans=a*b+c;prompt=`(${a} × ${b}) + ${c} = কত?`;}
+            else if(i%3===1){ans=a*b-c;prompt=`(${a} × ${b}) − ${c} = কত?`;}
+            else{ans=(a+b)*(c+1);prompt=`(${a} + ${b}) × ${c+1} = কত?`;}
+          }
+          opts=[String(ans+2),String(ans),String(ans-2)];list.push(question("math-"+mode+"-"+i,prompt,opts,1));
+        } else if(gameId==="color"){
+          const [name,hex]=palettes[i%palettes.length];
+          const offset=hard?((i%7)+1):((i%4)+1);
+          const choices=[palettes[(i+offset)%20],palettes[(i+offset+7)%20],palettes[(i+offset+13)%20],palettes[i%20]];
+          const order=[(i*3)%4,(i*3+1)%4,(i*3+2)%4,(i*3+3)%4];
+          const opts=order.map(k=>({label:choices[k][0],color:choices[k][1]}));
+          const correct=opts.findIndex(o=>o.label===name);
+          list.push(question("color-"+mode+"-"+i,hard?`এই রঙের নাম কোনটি? (Hard Level ${n})`:`নিচের রঙটি চিনে সঠিক নাম বেছে নাও (Level ${n}):`,opts,correct,hex));
+        } else if(gameId==="odd"){
+          const sets=hard?oddSetsHard:oddSetsEasy;const [items,odd]=sets[i%sets.length];
+          const rotated=[...items.slice(i%4),...items.slice(0,i%4)];
+          const oddItem=items[odd];const opts=[...rotated];const correct=opts.indexOf(oddItem);
+          list.push(question("odd-"+mode+"-"+i,`কোনটি অন্যগুলোর দলে পড়ে না? (চ্যালেঞ্জ ${n})`,opts,correct));
+        } else if(gameId==="emoji"){
+          const pair=emojiPairs[i%emojiPairs.length];const idx=i%emojiPairs.length;
+          const distractors=[emojiPairs[(idx+3)%20][1],emojiPairs[(idx+7)%20][1],emojiPairs[(idx+11)%20][1]];
+          const opts=[pair[1],...distractors];const shift=i%4;const rotated=[...opts.slice(shift),...opts.slice(0,shift)];
+          list.push(question("emoji-"+mode+"-"+i,`${hard?"ইমোজির অর্থ/ইঙ্গিত বুঝে উত্তর দাও":"ইমোজি দুটির সঙ্গে কোন উত্তরটি মেলে?"} ${pair[0]}  · Puzzle ${n}`,rotated,rotated.indexOf(pair[1])));
+        } else if(gameId==="riddle"){
+          if(!hard){
+            const a=i+3,b=(i%9)+2;
+            list.push(question("riddle-"+mode+"-"+i,`আমার কাছে ${a}টি আম ছিল। ${b}টি দিলাম, পরে আরও ${b+1}টি পেলাম। এখন কয়টি?`,[String(a+2),String(a+1),String(a-b)],1));
+          }else{
+            const x=i+4,y=(i%10)+3;
+            list.push(question("riddle-"+mode+"-"+i,`একটি সংখ্যাকে ৩ দিয়ে গুণ করে ${y} যোগ করলে ${x*3+y} হয়। সংখ্যাটি কত?`,[String(x+1),String(x),String(x-1)],1));
+          }
+        }
+      }
+      return list;
+    }
+    function setGameScreen(screen){
+      ["gameHome","gameMode","gamePlay"].forEach(id=>$(id).classList.toggle("game-hidden",id!==screen));
+    }
+    function startMiniGame(mode){
+      selectedMode=mode;gamePoints=0;gameLives=5;answered=false;questionNumber=0;
+      $("playTitle").textContent=selectedGame.name;$("playMode").textContent=mode.toUpperCase()+" MODE";
+      $("gameOverArea").classList.add("game-hidden");$("questionArea").classList.remove("game-hidden");
+      setGameScreen("gamePlay");nextMiniQuestion();
+    }
+    function getUnusedQuestion(){
+      const key=selectedGame.id+"-"+selectedMode;
+      const used=gameStore.used[key]||[];
+      const bank=buildQuestionBank(selectedGame.id,selectedMode);
+      const available=bank.filter(q=>!used.includes(q.id));
+      if(!available.length)return null;
+      const picked=available[Math.floor(Math.random()*available.length)];
+      gameStore.used[key]=[...used,picked.id];saveGameStore();
+      return picked;
+    }
+    function nextMiniQuestion(){
+      currentQuestion=getUnusedQuestion();answered=false;
+      if(!currentQuestion){finishMiniGame(true);return;}
+      questionNumber=(gameStore.used[selectedGame.id+"-"+selectedMode]||[]).length;
+      $("currentPoints").textContent=gamePoints+" ⭐";
+      $("currentLives").textContent="❤️".repeat(gameLives)+"🖤".repeat(5-gameLives);
+      $("currentQuestion").textContent=questionNumber+" / 100";
+      $("bestScore").textContent="High Score: "+(gameStore.high[selectedGame.id+"-"+selectedMode]||0);
+      $("lifetimePoints").textContent="Lifetime: "+(gameStore.lifetime||0);
+      $("questionText").textContent=currentQuestion.prompt;
+      const preview=$("colorPreview");preview.classList.toggle("game-hidden",!currentQuestion.swatch);
+      if(currentQuestion.swatch)preview.style.background=currentQuestion.swatch;
+      $("gameFeedback").textContent="";
+      $("answerOptions").innerHTML=currentQuestion.options.map((o,i)=>`<button class="game-option ${o.color?"color-option":""}" data-answer="${i}">${o.color?`<span class="color-dot" style="background:${o.color}"></span>`:""}${o.label}</button>`).join("");
+      document.querySelectorAll("[data-answer]").forEach(btn=>btn.addEventListener("click",()=>answerMiniQuestion(Number(btn.dataset.answer))));
+    }
+    function answerMiniQuestion(choice){
+      if(answered||!currentQuestion)return;answered=true;
+      const correct=choice===currentQuestion.answer;
+      document.querySelectorAll("[data-answer]").forEach(b=>b.disabled=true);
+      if(correct){
+        const points=selectedMode==="hard"?20:10;gamePoints+=points;gameStore.lifetime=(gameStore.lifetime||0)+points;
+        $("gameFeedback").textContent="সঠিক উত্তর! +"+points+" ⭐";
+        $("gameFeedback").style.color="#55d6be";
+      }else{
+        gameLives=Math.max(0,gameLives-1);
+        $("gameFeedback").textContent="ভুল হয়েছে! সঠিক উত্তর: "+currentQuestion.options[currentQuestion.answer].label;
+        $("gameFeedback").style.color="#ff8794";
+      }
+      const key=selectedGame.id+"-"+selectedMode;
+      gameStore.high[key]=Math.max(gameStore.high[key]||0,gamePoints);saveGameStore();
+      $("currentPoints").textContent=gamePoints+" ⭐";
+      $("currentLives").textContent="❤️".repeat(gameLives)+"🖤".repeat(5-gameLives);
+      $("bestScore").textContent="High Score: "+gameStore.high[key];
+      $("lifetimePoints").textContent="Lifetime: "+gameStore.lifetime;
+      const next=document.createElement("button");next.className="game-btn primary";next.textContent=gameLives===0?"See Result":"Next Question →";
+      next.addEventListener("click",()=>{next.remove();if(gameLives===0)finishMiniGame(false);else nextMiniQuestion();});
+      $("answerOptions").appendChild(next);
+    }
+    function finishMiniGame(exhausted){
+      $("questionArea").classList.add("game-hidden");$("gameOverArea").classList.remove("game-hidden");
+      $("gameOverTitle").textContent=exhausted?"১০০টি প্রশ্ন শেষ! 🎉":"Game Over!";
+      $("gameOverText").textContent=exhausted?`এই mode-এর সব ১০০টি প্রশ্ন শেষ করেছো। তোমার পয়েন্ট: ${gamePoints} ⭐`:`তোমার পয়েন্ট: ${gamePoints} ⭐ · ৫টি Life শেষ। নতুন গেমে নতুন প্রশ্ন পাবে।`;
+      $("currentPoints").textContent=gamePoints+" ⭐";
+      const key=selectedGame.id+"-"+selectedMode;
+      gameStore.high[key]=Math.max(gameStore.high[key]||0,gamePoints);saveGameStore();
+    }
+    function showGamesHome(){setGameScreen("gameHome");}
+    renderGameTiles();
+    document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>startMiniGame(b.dataset.mode)));
+    $("backToGames").addEventListener("click",showGamesHome);
+    $("quitGame").addEventListener("click",showGamesHome);
+    $("newGameButton").addEventListener("click",()=>startMiniGame(selectedMode));
+    $("changeModeButton").addEventListener("click",()=>openGameMode(selectedGame.id));
   </script>
 </body>
 </html>
