@@ -44,13 +44,15 @@
     .game-notice{color:var(--muted);font-size:.85rem}
     @media(max-width:650px){.games-grid{grid-template-columns:1fr}.game-panel{padding:16px}.game-stats{grid-template-columns:repeat(3,1fr)}.game-options{grid-template-columns:1fr 1fr}}
 
+
+    .quick-tools{padding:8px 0 28px}.quick-game-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border:1px solid var(--accent);border-radius:12px;padding:11px 16px;background:linear-gradient(120deg,var(--accent),var(--glow));color:white;font-weight:800;white-space:nowrap}.quick-game-link:hover{transform:translateY(-1px)}
   </style>
 </head>
 <body>
   <div class="wrap">
     <nav class="nav">
       <div class="brand">RATUL</div>
-      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="theme-button" id="themeButton" type="button" aria-label="Change website color"><span class="palette-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.1a2 2 0 0 0 1.45-3.35 1.45 1.45 0 0 1 1.05-2.45H17a3.8 3.8 0 0 0 3.8-3.8A8 8 0 0 0 12 3.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="7.8" cy="10" r="1.35" fill="#ff8fbd"/><circle cx="11" cy="7.1" r="1.35" fill="#f4c65e"/><circle cx="15.1" cy="8.1" r="1.35" fill="#72dfa0"/><circle cx="8.2" cy="14.2" r="1.35" fill="#55c7ff"/></svg></span><span id="themeName">Change Color</span></button><span><a href="#about">About</a><a href="#birthday">Birthday</a><a href="#dreams">Dreams</a><a href="#people">People</a><a href="#diary">Diary</a><a href="#contact">Contact</a><a href="#miniGames">Games</a></span></div>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="theme-button" id="themeButton" type="button" aria-label="Change website color"><span class="palette-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.1a2 2 0 0 0 1.45-3.35 1.45 1.45 0 0 1 1.05-2.45H17a3.8 3.8 0 0 0 3.8-3.8A8 8 0 0 0 12 3.2Z" stroke="currentColor" stroke-width="1.6"/><circle cx="7.8" cy="10" r="1.35" fill="#ff8fbd"/><circle cx="11" cy="7.1" r="1.35" fill="#f4c65e"/><circle cx="15.1" cy="8.1" r="1.35" fill="#72dfa0"/><circle cx="8.2" cy="14.2" r="1.35" fill="#55c7ff"/></svg></span><span id="themeName">Change Color</span></button><span><a href="#about">About</a><a href="#birthday">Birthday</a><a href="#dreams">Dreams</a><a href="#people">People</a><a href="#diary">Diary</a><a href="#contact">Contact</a></span></div>
     </nav>
     <header class="hero">
       <div class="eyebrow">My Personal Life Website</div>
@@ -76,6 +78,9 @@
         </div>
       </div>
     </section>
+    <div class="quick-tools" aria-label="Games shortcut">
+      <a class="quick-game-link" href="#miniGames" aria-label="Go to mini games">🎮 Games</a>
+    </div>
     <section id="birthday">
       <h2 class="heading"><span>🎂</span> Amar Birthday Countdown</h2>
       <div class="card birthday-card">
@@ -502,6 +507,8 @@
     $("quitGame").addEventListener("click",showGamesHome);
     $("newGameButton").addEventListener("click",()=>startMiniGame(selectedMode));
     $("changeModeButton").addEventListener("click",()=>openGameMode(selectedGame.id));
+
+
   </script>
 </body>
 </html>
